@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare Texas A&M CSCE 221 sections and build a study plan for Spring 2027.">
+  <title>Degree Planner · CSCE 221</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to course selection</a>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">DP</span> Degree Planner</a>
+      <span class="term">Spring 2027</span>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <div class="course">
+      <div>
+        <p class="eyebrow">CSCE 221 <span>•</span> 4 credit hours</p>
+        <h1>Data Structures and Algorithms</h1>
+        <p class="subtle">Compare lecture and lab schedules, instructor ratings, and past grades before adding a section to your plan.</p>
+      </div>
+      <a class="button secondary" href="https://howdy.tamu.edu/main/home/class-search-ui" target="_blank" rel="noopener">Open Howdy</a>
+    </div>
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Study scenario and semester plan">
+        <section class="panel side">
+          <h2>Degree requirement</h2>
+          <div class="requirement">Computer Science BS core <span id="requirement-status" class="badge">Needed</span></div>
+          <details>
+            <summary>Prerequisites</summary>
+            <p>Earn a C or better in CSCE 120 or 121, and earn a C or better in CSCE 222 or ECEN 222 or take it concurrently.</p>
+            <p>The sample student has completed CSCE 120 and is planning to take CSCE 222 concurrently.</p>
+            <a href="https://catalog.tamu.edu/undergraduate/course-descriptions/csce/" target="_blank" rel="noopener">Texas A&amp;M catalog</a>
+          </details>
+        </section>
+        <section class="panel side">
+          <div class="side-heading"><h2 id="plan-heading" tabindex="-1">My semester plan</h2><strong id="credits">3 credits</strong></div>
+          <p class="subtle side-copy">Sample College Station schedule. Changes are saved on this device.</p>
+          <div class="plan-item">
+            <strong>CSCE 222</strong>
+            <span>Mon, Wed &amp; Fri · 8:00–8:50 AM</span>
+          </div>
+          <div id="planned" aria-live="polite"></div>
+          <button type="button" class="button secondary reset" id="reset" disabled>Reset study session</button>
+        </section>
+      </aside>
+      <div class="content">
+        <section class="panel comparison" id="compare-panel" aria-labelledby="compare-heading" hidden>
+          <div class="section-heading">
+            <div><h2 id="compare-heading" tabindex="-1">Compare sections</h2><p class="subtle">RMP ratings cover all courses. Grade distributions cover the past CSCE 221 sections listed on each card.</p></div>
+            <button type="button" id="clear-compare" class="button secondary">Clear comparison</button>
+          </div>
+          <div class="compare-grid" id="comparison"></div>
+        </section>
+        <section class="panel directory" aria-labelledby="sections-heading">
+          <div class="section-heading">
+            <div><h2 id="sections-heading" tabindex="-1">Spring 2027 sections</h2><p id="results" class="subtle"></p></div>
+            <div class="filters">
+              <label><span class="sr-only">Instructor</span><select id="instructor"><option value="">All instructors</option></select></label>
+              <label class="check"><input type="checkbox" id="fit-only"> Fits my plan</label>
+            </div>
+          </div>
+          <p class="guidance" id="compare-help">Select up to two sections to compare side by side.</p>
+          <div id="sections" class="sections"></div>
+        </section>
+      </div>
+    </div>
+    <footer class="sources">
+      Schedule from <a href="https://howdy.tamu.edu/main/home/class-search-ui" target="_blank" rel="noopener">Howdy Public Class Search</a>.
+      Historical grades from <a href="https://anex.us/grades/" target="_blank" rel="noopener">ANEX</a> and the <a href="https://web-as.tamu.edu/gradereports/" target="_blank" rel="noopener">Texas A&amp;M Registrar</a>.
+      Ratings from <a href="https://www.ratemyprofessors.com/school/1003" target="_blank" rel="noopener">Rate My Professors</a>.
+      Verified December 1, 2026. For registration details, check Howdy.
+    </footer>
+  </main>
+  <div class="compare-tray" id="tray" hidden>
+    <div><strong id="compare-count"></strong><span id="compare-ids"></span></div>
+    <button type="button" class="button primary" id="jump-compare">View comparison</button>
+  </div>
+  <p class="sr-only" id="status" role="status"></p>
+</body>
+</html>
