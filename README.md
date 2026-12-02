@@ -12,12 +12,6 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Then visit <http://127.0.0.1:8000>. The app has no build step or runtime dependencies.
 
-## Study task
-
-> You need to take CSCE 221 and already have CSCE 222 in your plan. Compare two sections, pick one that fits, and explain your choice.
-
-Record whether the student finds a section without a lecture or lab conflict, what they look at when comparing, and where they hesitate. Use **Reset study session** between participants. The sample student is based in College Station, is in the regular track, and has completed CSCE 120. The CSCE 222 time block is part of the study scenario. Plans are saved in local browser storage.
-
 ## Source snapshot
 
 - **Schedule.** [Howdy Public Class Search](https://howdy.tamu.edu/main/home/class-search-ui), Spring 2027 – College Station term, CSCE subject and 221 course-number filter. Verified all 14 returned rows on December 1, 2026. The result includes the Galveston section. Section numbers, CRNs, instructors, campus, and lecture and lab times and rooms are recorded in `data.js`.
